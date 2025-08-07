@@ -1,0 +1,3 @@
+/* Placeholder untuk gambar komik perjalanan cinta */
+/* File ini akan diganti dengan file asli "Gini kah,jpeg" */
+/* Ukuran yang disarankan: 800x600 piksel atau rasio 4:3 */

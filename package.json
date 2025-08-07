@@ -1,0 +1,35 @@
+{
+  "name": "wedding-invitation-bella-deni",
+  "version": "1.0.0",
+  "description": "Modern digital wedding invitation website for Bella & Deni",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "dev": "live-server --port=3000 --open=/index.html",
+    "build": "echo 'No build process required for static HTML'",
+    "preview": "live-server --port=8080 --no-browser"
+  },
+  "keywords": [
+    "wedding",
+    "invitation",
+    "html",
+    "css",
+    "javascript",
+    "responsive",
+    "modern"
+  ],
+  "author": "Wedding Invitation Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/wedding-invitation-bella-deni.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/wedding-invitation-bella-deni/issues"
+  },
+  "homepage": "https://github.com/username/wedding-invitation-bella-deni#readme"
+}
